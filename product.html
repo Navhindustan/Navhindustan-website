@@ -1,4 +1,4 @@
-<!DOCTYPE html><!--  This site was created in Webflow. https://webflow.com  --><!--  Last Published: Tue Jul 28 2026 04:37:06 GMT+0000 (Coordinated Universal Time)  -->
+<!DOCTYPE html><!--  This site was created in Webflow. https://webflow.com  --><!--  Last Published: Wed Dec 09 2026 12:29:19 GMT+0000 (Coordinated Universal Time)  -->
 <html data-wf-page="69254652b5f3ca8fddd29153" data-wf-site="691c1efca37dfa551b076ae6">
 <head>
   <meta charset="utf-8">
@@ -176,8 +176,29 @@
           </div>
         </div>
         <div class="cotact-right">
+          <div class="form-block-2 hide w-form">
+            <form id="email-form" name="email-form" data-name="Email Form" method="get" data-wf-page-id="69254652b5f3ca8fddd29153" data-wf-element-id="ab1367ee-37cf-f4a3-7645-e102ac4d866a"><label for="name" class="body-regular tittle">Name<span class="text-span-2">*</span></label><input class="text-field-2 w-input" maxlength="256" name="name" data-name="Name" pattern="^[A-Za-z]+$" placeholder="Name" type="text" id="name" required="">
+              <div class="form-left-right">
+                <div class="left-form"><label for="email" class="body-regular tittle">Email<span class="text-span-2">*</span></label><input class="text-field-3 w-input" maxlength="256" name="email" data-name="Email" placeholder="Email" type="email" id="email" required=""></div>
+                <div class="left-form right"><label for="phone" class="body-regular tittle">Phone<span class="text-span-2">*</span></label><input class="text-field-3 w-input" maxlength="256" name="phone" data-name="phone" pattern="[0-9]{10}" placeholder="Phone" type="tel" id="phone" required=""></div>
+              </div><label for="service" class="body-regular tittle">Service<span class="text-span-2">*</span></label>
+              <div class="service-div"><select id="service" name="service" data-name="service" required="" class="select-field-3 w-select">
+                  <option value="">Choose Service</option>
+                  <option value="Calico printer">Calico printer</option>
+                  <option value="Cardroomer">Cardroomer</option>
+                  <option value="Cardmaker">Cardmaker</option>
+                  <option value="Cloth lapper">Cloth lapper</option>
+                </select></div><label for="message" class="body-regular tittle">Message<span class="text-span-2">*</span></label><textarea id="message" name="message" maxlength="5000" data-name="message" placeholder="Type your message..." required="" class="textarea-2 w-input"></textarea><input type="submit" data-wait="Please wait..." class="submit-button-2 w-button" value="Submit">
+            </form>
+            <div class="w-form-done">
+              <div>Thank you! Your submission has been received!</div>
+            </div>
+            <div class="w-form-fail">
+              <div>Oops! Something went wrong while submitting the form.</div>
+            </div>
+          </div>
           <div class="form-block w-form">
-            <form id="email-form" name="email-form" action="https://formsubmit.co/nirmal@quartrdesign.com" method="POST" class="form"><input name="_subject" type="hidden" value="New enquiry - Nav Hindustan Spinners website"/><input name="_captcha" type="hidden" value="false"/><input name="_template" type="hidden" value="table"/><input name="_next" type="hidden" value="https://navhindustan.onrender.com/thank-you.html"/>
+            <form id="email-form" name="email-form" data-name="Email Form" method="get" class="form" data-wf-page-id="69254652b5f3ca8fddd29153" data-wf-element-id="ab1367ee-37cf-f4a3-7645-e102ac4d8690">
               <div class="div-block-9 hide">
                 <h5 class="h5-semibold">Contact us</h5>
                 <div class="body-regular sub-text">Reach out to us for product details, pricing, samples, or bulk requirements.</div>
@@ -185,15 +206,15 @@
               <div class="contact-main">
                 <div class="body-regular form-text">Name<a href="#" class="link-2">*</a>
                 </div>
-                <div class="field-wrap"><input class="text-field w-input" maxlength="256" name="First-Name" data-name="First Name" placeholder="Enter your name ..." type="text" id="First-Name" required=""></div>
+                <div pattern="^[A-Za-z]+$" class="field-wrap"><input class="text-field w-input" maxlength="256" name="First-Name" data-name="First Name" pattern="^[A-Za-z]+$" placeholder="Enter your name ..." type="text" id="First-Name" required=""></div>
                 <div class="field-wrap">
                   <div class="div-block-59">
                     <div class="body-regular form-text">Email<a href="#" class="link-2">*</a>
                     </div><input class="text-field w-input" maxlength="256" name="Email" data-name="Email" placeholder="Enter your email..." type="email" id="Email" required="">
                   </div>
-                  <div class="div-block-59">
+                  <div pattern="[0-9]{10}" class="div-block-59">
                     <div class="body-regular form-text">Phone<a href="#" class="link-2">*</a>
-                    </div><input class="text-field w-input" maxlength="256" name="Phone-Number" data-name="Phone Number" placeholder="Enter your number" type="tel" id="Phone-Number" required="">
+                    </div><input class="text-field w-input" maxlength="256" name="Phone-Number" data-name="Phone Number" pattern="[0-9]{10}" placeholder="Enter your number" type="tel" id="Phone-Number" required="">
                   </div>
                 </div>
                 <div class="div-block-49">
